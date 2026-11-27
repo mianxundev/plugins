@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "com.norma.device_brief",
+  "version": "0.1.0",
+  "api_version": "1.0.0",
+  "requires": [],
+  "author": ["mianxundev"],
+  "main": "main.js",
+  "display_name": {
+    "zh": "设备速览",
+    "en": "Device Brief"
+  },
+  "description": {
+    "zh": "一键获取设备与网络状态快照：机型、电量、内存、存储、出口 IP、前台应用、域名连通性。排查网络与代理问题时最省事的一步。",
+    "en": "One-shot device & network snapshot: model, battery, memory, storage, egress IP, foreground app and per-host connectivity."
+  },
+  "subpackages": [
+    {
+      "id": "device_brief",
+      "entry": "packages/device_brief.js",
+      "enabled_by_default": true,
+      "display_name": {
+        "zh": "设备速览",
+        "en": "Device Brief"
+      },
+      "description": {
+        "zh": "设备状态快照与网络诊断",
+        "en": "Device snapshot and network diagnostics"
+      }
+    }
+  ]
+}

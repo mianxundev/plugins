@@ -1,0 +1,13 @@
+{
+  "name": "operit-device-brief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Operit ToolPkg: device & network snapshot tools",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
